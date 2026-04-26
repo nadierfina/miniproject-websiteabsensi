@@ -1,0 +1,105 @@
+/* === RESET DASAR === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* === BACKGROUND === */
+body {
+  background-color: #e9f0fb;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* === WRAPPER TENGAH === */
+.center-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* === CARD === */
+.card {
+  background: #fff;
+  width: 430px;
+  padding: 40px 40px 35px;
+  border-radius: 14px;
+  text-align: center;
+
+  /* shadow lebih soft — SANGAT MIRIP */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* === LOGO === */
+.logo {
+  width: 105px;
+  margin-bottom: 18px;
+}
+
+/* === TEKS UTAMA === */
+h1 {
+  font-size: 17.5px;
+  font-weight: 600;
+  color: #1a1a1a;
+  line-height: 1.45;
+  margin-bottom: 18px;
+}
+
+/* === LABEL KECIL === */
+.label {
+  font-size: 13.5px;
+  color: #4a4a4a;
+  margin-bottom: 22px;
+}
+
+/* === TOMBOL === */
+.btn {
+  display: block;
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 28px;
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  margin-bottom: 14px;
+  transition: 0.18s ease-in-out;
+  font-size: 14.3px;
+}
+
+/* warna tombol sangat mirip dengan gambar */
+.primary {
+  background-color: #063970;
+  color: #fff;
+}
+
+/* hover lembut */
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* === RESPONSIVE HP === */
+@media (max-width: 480px) {
+  .card {
+    width: 90%;
+    padding: 35px 25px;
+  }
+
+  .logo {
+    width: 95px;
+  }
+
+  h1 {
+    font-size: 16px;
+  }
+
+  .btn {
+    padding: 11px 0;
+    font-size: 14px;
+  }
+}

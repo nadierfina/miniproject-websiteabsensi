@@ -1,0 +1,150 @@
+/* =========================
+   DASHBOARD UTAMA
+========================= */
+
+.dashboard-container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #1e293b;
+}
+
+/* =========================
+   CARD GRID
+========================= */
+
+.cards-modern {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* =========================
+   STAT CARD
+========================= */
+
+.stat-card {
+  padding: 22px;
+  border-radius: 18px;
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.stat-title {
+  font-size: 15px;
+  opacity: 0.9;
+  margin-bottom: 8px;
+}
+
+.stat-number {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.stat-desc {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* =========================
+   GRADIENT WARNA
+========================= */
+
+.gradient-purple {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+}
+
+.gradient-blue {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+
+.gradient-orange {
+  background: linear-gradient(135deg, #f97316, #fb923c);
+}
+
+.gradient-green {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+.gradient-violet {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+.gradient-red {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+}
+
+/* =========================
+   QUICK ACTION
+========================= */
+
+.quick-actions-box {
+  grid-column: 1 / -1;
+  margin-top: 30px;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  border-radius: 18px;
+  padding: 25px;
+  color: #fff;
+}
+
+.quick-actions-box h3 {
+  margin-bottom: 18px;
+  font-size: 20px;
+}
+
+.action-item {
+  display: block;
+  background: #ffffff;
+  color: #0f172a;
+  padding: 18px;
+  border-radius: 14px;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.action-item:hover {
+  background: #e2e8f0;
+  transform: translateY(-3px);
+}
+
+.action-item h4 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.action-item p {
+  margin: 0;
+  font-size: 13px;
+  color: #475569;
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 20px;
+  }
+
+  .stat-number {
+    font-size: 28px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+}

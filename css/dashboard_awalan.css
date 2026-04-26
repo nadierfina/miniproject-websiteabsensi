@@ -1,0 +1,157 @@
+/* =========================
+   RESET & BODY
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f7f8fa;
+  color: #1e293b;
+}
+
+/* =========================
+   DASHBOARD CONTAINER
+========================= */
+.dashboard-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* =========================
+   CARD GRID
+========================= */
+.cards-modern {
+  display: flex;
+  gap: 18px;
+  flex-wrap: nowrap;
+  justify-content: center;
+}
+
+/* =========================
+   STAT CARD
+========================= */
+.stat-card {
+  padding: 22px;
+  border-radius: 18px;
+  color: #fff;
+  min-height: 150px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  max-width: 220px;
+  min-width: 200px;
+  text-align: center;
+  gap: 8px;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+}
+
+.stat-title {
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.95;
+}
+
+.stat-number {
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.stat-desc {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* =========================
+   GRADIENT COLORS
+========================= */
+.gradient-purple {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+}
+
+.gradient-blue {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+
+.gradient-orange {
+  background: linear-gradient(135deg, #f97316, #fb923c);
+}
+
+.gradient-green {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+.gradient-violet {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+/* =========================
+   QUICK ACTION
+========================= */
+.quick-actions-box {
+  margin-top: 35px;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  border-radius: 20px;
+  padding: 25px;
+  color: #fff;
+}
+
+.quick-actions-box h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.action-item {
+  display: block;
+  background: #ffffff;
+  color: #0f172a;
+  padding: 18px;
+  border-radius: 14px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.action-item:hover {
+  background: #e2e8f0;
+  transform: translateY(-3px);
+}
+
+.action-item h4 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.action-item p {
+  margin: 0;
+  font-size: 13px;
+  color: #475569;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .dashboard-container {
+    max-width: 100%;
+  }
+
+  .stat-number {
+    font-size: 28px;
+  }
+}

@@ -1,0 +1,231 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #eaf0ff;
+}
+
+/* ======= Header ======= */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 6px 25px;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-left img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.navbar-left h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1b2430;
+}
+
+.logout {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.logout:hover {
+  background-color: #c0392b;
+}
+
+/* ======= TAB BAR ======= */
+.tab-container {
+  display: flex;
+  background-color: #f3f4f6;
+  border-bottom: 2px solid transparent;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 12px 0;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.tab.active {
+  background-color: #fff;
+  border-bottom: 3px solid #007bff;
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* ======= MENU BUTTON ======= */
+.menu-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px 0;
+  background: transparent;
+  flex-wrap: wrap;
+}
+
+.menu-btn {
+  background: #e8ecf8;
+  border: 2px solid #d1d9f5;
+  padding: 12px 26px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu-btn:hover {
+  background: #cfd9ff;
+}
+
+.menu-btn.active {
+  background: #0b47b7;
+  border-color: #0b47b7;
+  color: white;
+}
+
+/* ====== TABLE SECTION ====== */
+.table-section {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 40px;
+}
+
+.table-container {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 1150px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+}
+
+.table-container h3 {
+  text-align: center;
+  color: #1f3b73;
+  margin: 25px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+thead {
+  background-color: #1f3b73;
+  color: white;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #e0e6f0;
+  vertical-align: middle;
+}
+
+td img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #dce3f0;
+}
+
+/* ====== ACTION BUTTONS ====== */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-edit {
+  background: #3498db;
+  color: #fff;
+}
+
+.btn-edit:hover {
+  background: #2980b9;
+  transform: scale(1.05);
+}
+
+.btn-delete {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 768px) {
+  .menu-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu {
+    width: 80%;
+    text-align: center;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+  }
+
+  .avatar {
+    width: 35px;
+    height: 35px;
+  }
+
+  .logout {
+    padding: 6px 14px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .btn-edit,
+  .btn-delete {
+    width: 70px;
+  }
+}

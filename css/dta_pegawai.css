@@ -1,0 +1,135 @@
+/* ====== TOMBOL TAMBAH PEGAWAI ====== */
+.add-pegawai {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.add-pegawai a {
+  background: white;
+  padding: 12px 25px;
+  border-radius: 12px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+  border: 1px solid #e3e3e3;
+  font-weight: 600;
+}
+
+/* ====== TABLE ====== */
+.table-box {
+  width: 95%;
+  max-width: 1400px;
+  margin: 24px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow-x: auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1050px;
+}
+
+table th:nth-child(7),
+table td:nth-child(7) {
+  width: 80px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+thead {
+  background: #0d2341;
+}
+
+thead th {
+  padding: 16px 12px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+tbody tr td {
+  padding: 14px 18px;
+  background: white;
+  font-size: 14px;
+  border-bottom: 4px solid #b7b1b1;
+  text-align: center;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===== KOLOM GAMBAR ABSENSI ===== */
+.foto-wrapper {
+  width: 60px;
+  height: 60px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.foto-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* ====== BUTTON EDIT & HAPUS ====== */
+.btn-edit {
+  background: #18c3e0;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn-delete {
+  background: #e72828;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+td.aksi-col {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.btn-edit,
+.btn-delete {
+  display: inline-block;
+  margin: 4px 0;
+}
+
+/* ===== BUTTON AKSI  ===== */
+td.aksi-col a.aksi-btn {
+  display: block;
+  width: 70px;
+  padding: 5px 0;
+  font-size: 13px;
+  margin: 5px auto;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .table-box {
+    width: 100%;
+    border-radius: 0;
+    margin: 16px 0;
+  }
+
+  table {
+    min-width: 900px;
+  }
+}

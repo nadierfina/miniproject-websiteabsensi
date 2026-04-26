@@ -1,0 +1,152 @@
+/* ===== GLOBAL ===== */
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0b2c5f;
+  margin: 0;
+  padding: 30px 0;
+  overflow-y: auto; /* SCROLL SEDANG */
+}
+
+/* ===== WRAPPER ===== */
+.card-wrapper {
+  background: #bfe3f3;
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 25px;
+}
+
+/* ===== CONTAINER (SEBELAHAN) ===== */
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  flex-wrap: nowrap; /* PASTI SEBELAHAN */
+}
+
+/* ===== ID CARD (TIDAK BESAR) ===== */
+.idcard {
+  width: 240px; /* DIPERKECIL */
+  height: 380px;
+  padding: 18px;
+  border-radius: 22px;
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* DEPAN */
+.front {
+  background: linear-gradient(180deg, #0b2c5f, #162c52);
+}
+
+/* BELAKANG */
+.back {
+  background: #0b2c5f;
+}
+
+/* ===== HEADER KARTU ===== */
+.card-header {
+  text-align: center;
+}
+
+.card-header img {
+  width: 34px;
+  margin-bottom: 6px;
+}
+
+.card-header h4 {
+  font-size: 12px;
+  margin: 0;
+  line-height: 1.3;
+}
+
+/* ===== FOTO ===== */
+.card-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 18px auto;
+  border: 3px solid #fff;
+}
+
+/* ===== TEXT DEPAN ===== */
+.idcard h3 {
+  text-align: center;
+  font-size: 14px;
+  margin: 8px 0 4px;
+}
+
+.idcard p {
+  text-align: center;
+  font-size: 13px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.idcard small {
+  display: block;
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+/* ===== BACK TEXT ===== */
+.back h4 {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.back p {
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* ===== BUTTON PRINT (KECIL & DI BAWAH) ===== */
+.btn-print {
+  display: block;
+  margin: 25px auto 0;
+  background: #0b2c5f;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* ===== PRINT MODE ===== */
+@media print {
+  body {
+    background: #fff;
+    padding: 0;
+  }
+
+  .btn-print {
+    display: none;
+  }
+
+  .card-wrapper {
+    background: none;
+    padding: 0;
+  }
+
+  .card-container {
+    gap: 6mm;
+  }
+
+  .idcard {
+    width: 85.6mm;
+    height: 53.98mm;
+    padding: 8mm;
+  }
+}
